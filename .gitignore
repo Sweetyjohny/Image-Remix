@@ -1,0 +1,24 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Node / build output
+node_modules/
+frontend/dist/
+dist/
+
+# Test images and generated files
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+!frontend/public/**
+!frontend/src/**
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
